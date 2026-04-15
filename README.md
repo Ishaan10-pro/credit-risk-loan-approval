@@ -56,10 +56,9 @@ The app allows users to input financial details and get real-time loan approval 
 
 ---
 
-## 📷 Application Preview
+>## 📷 Application Preview
 
-> Add your screenshot here
-
+![App Screenshot](dashboard.png)
 ---
 
 ## 🚀 How to Run
